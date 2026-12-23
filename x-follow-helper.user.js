@@ -3,6 +3,7 @@
 // @namespace    local.x-follow-helper
 // @version      1.0.0
 // @description  相互フォローを隠し、非相互の候補を強調。解除操作は行いません。
+// @license      LicenseRef-MITNC-1.0
 // @match        https://x.com/*
 // @run-at       document-idle
 // @inject-into  content
